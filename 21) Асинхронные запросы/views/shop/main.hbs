@@ -1,0 +1,22 @@
+<h2>Search: </h2>
+{{#if hasId}}
+  <form action="/shop/equalOrRange" method="POST">
+    <h2 for="equalOrRange">Выберите искать по точному id или диапазону id</h2>
+    <select name="equalOrRange">
+      <option value="id">Id</option>
+      <option value="equal">Range</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+{{/if}}
+
+{{#if hasTitle}}
+  <form action="/shop/search" method="POST">
+    <label for="name">Title</label>
+    <input type="text" id="name" placeholder="Enter title" name="title">
+
+    <input type="hidden" name="idOrTitle" value="title">
+
+    <button type="submit">Search</button>
+  </form>
+{{/if}}

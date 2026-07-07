@@ -1,0 +1,25 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+{{#if hasMyError}}
+  <h1>{{myError}}</h1>
+{{/if}}
+
+<form action="/admin/saveEdit" method="POST" enctype="multipart/form-data">
+  <label for="title">Title</label>
+  <input class="{{#if errorTitle}}invalid{{else}}valid{{/if}}" type="text" id="title" name="newTitle" placeholder="Enter Title Product" value="{{product.title}}">
+  <br><br>
+  <label for="image">Image</label>
+  <input type="file" id="image" name="newImage">
+
+  <input type="hidden" name="oldImageUrl" value="{{product.imageurl}}">
+  
+  <br><br>
+  <label for="description">Description</label>
+  <input class="{{#if errorDescription}}invalid{{else}}valid{{/if}}" type="text" id="description" name="newDescription" placeholder="Enter Description Product" value="{{product.description}}">
+  <br><br>
+  <label for="price">Price</label>
+  <input class="{{#if errorPrice}}invalid{{else}}valid{{/if}}" type="text" id="price" name="newPrice" placeholder="Enter Price Product" value="{{product.price}}">
+  <br><br>
+  <input type="hidden" name="productId" value="{{product.id}}">
+  <button type="submit">Edit</button>
+</form>

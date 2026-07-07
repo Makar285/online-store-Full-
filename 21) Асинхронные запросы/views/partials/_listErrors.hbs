@@ -1,0 +1,9 @@
+{{#if hasError}}
+  <h1>Errors:</h1>
+  <ol>
+    {{#each arrayErrors}}
+      <li>Error: {{this.msg}}</li>
+      <br>
+    {{/each}}
+  </ol>
+{{/if}}

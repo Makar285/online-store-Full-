@@ -1,0 +1,25 @@
+<h1>Products: </h1>
+{{#if lengthPositive}}
+  {{#each products}}
+    <div class="product">
+      <h2>Title: {{this.title}}</h2>
+      <h2>Description: {{this.description}}</h2>
+      <h2>Price: ${{this.price}}</h2>
+      <img src="/{{this.imageurl}}" alt="{{this.title}}">
+      <h1>TEST: id: {{this.id}}</h1>
+      
+      {{> _detailInformation}}
+      
+      {{> _buttonAddToCart}}
+    </div>
+  {{/each}}
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  {{> _pagination page=page firstPage=firstPage lastPage=lastPage otherPage=otherPage afterPage=afterPage beforePage=beforePage lastPageNumber=lastPageNumber beforePageNotEqualOne=beforePageNotEqualOne afterPageNotEqualLastPageNumber=afterPageNotEqualLastPageNumber}}
+{{else}}
+  <h1>No Products</h1>
+{{/if}}

@@ -1,0 +1,13 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+<form action="/login" method="POST">
+  <label for="email">Email: </label>
+  <input class="{{#if errorEmail}}invalid{{else}}valid{{/if}}" type="email" placeholder="Enter Your Email" id="email" name="email" value="{{email}}">
+  <br><br>
+  <label for="password">Password: </label>
+  <input class="{{#if errorPassword}}invalid{{else}}valid{{/if}}" type="password" placeholder="Enter Your password" id="password" name="password" value="{{password}}">
+  <br><br>
+  <button type="submit">Login</button>
+  <br><br>
+  <a href="/reset">Reset Password</a>
+</form>

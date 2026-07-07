@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{pageTitle}}</title>
+  {{#if hasCSS}}
+    <link rel="stylesheet" href="/css/main.css">
+  {{/if}}
+</head>
+<body>
+  <header>
+    <a class="{{#if activeShop}}active{{/if}}" href="/shop">Shop</a><br><br>
+    <a class="{{#if activeProducts}}active{{/if}}" href="/shop/products?page=1">Products</a><br><br>
+
+    {{#if isLoggedIn}}
+      <a class="{{#if activeCart}}active{{/if}}" href="/shop/cart">Cart</a><br><br>
+      <a class="{{#if activeOrders}}active{{/if}}" href="/orders">Orders</a><br><br>
+      <a class="{{#if activeAddProduct}}active{{/if}}" href="/admin/addProduct">AddProduct</a><br><br>
+      <a class="{{#if activeAdminProducts}}active{{/if}}" href="/admin/products">ProductsAdmin</a><br><br>
+      
+      <a href="/logout">Logout</a><br><br>
+    {{else}}
+      <a class="{{#if activeSignup}}active{{/if}}" href="/signup">Signup</a><br><br>
+      <a class="{{#if activeLogin}}active{{/if}}" href="/login">Login</a><br><br>
+    {{/if}}
+  </header>
+  {{{body}}}
+</body>
+</html>

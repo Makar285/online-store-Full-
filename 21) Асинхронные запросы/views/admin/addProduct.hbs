@@ -1,0 +1,21 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+{{#if hasMyError}}
+  <h1>{{myError}}</h1>
+{{/if}}
+
+<form action="/admin/addProduct" method="POST" enctype="multipart/form-data">
+  <label for="title">Title</label>
+  <input value="{{title}}" class="{{#if errorTitle}}invalid{{else}}valid{{/if}}" type="text" id="title" name="title" placeholder="Enter Title Product">
+  <br><br>
+  <label for="image">Image</label>
+  <input type="file" id="image" name="image">
+  <br><br>
+  <label for="description">Description</label>
+  <input value="{{description}}" class="{{#if errorDescription}}invalid{{else}}valid{{/if}}" type="text" id="description" name="description" placeholder="Enter Description Product">
+  <br><br>
+  <label for="price">Price</label>
+  <input value="{{price}}" class="{{#if errorPrice}}invalid{{else}}valid{{/if}}" type="number" id="price" name="price" placeholder="Enter Price Product">
+  <br><br>
+  <button type="submit">Add</button>
+</form>

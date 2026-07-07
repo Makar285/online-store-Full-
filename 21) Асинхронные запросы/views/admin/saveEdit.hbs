@@ -1,0 +1,15 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+<form action="/admin/saveEdit", method="POST">
+  <label for="title">Title</label>
+  <input class="{{#if errorTitle}}invalid{{else}}valid{{/if}}" type="text" id="title" name="newTitle" placeholder="Enter Title Product" value="{{newTitle}}">
+  <br><br>
+  <label for="description">Description</label>
+  <input class="{{#if errorDescription}}invalid{{else}}valid{{/if}}" type="text" id="description" name="newDescription" placeholder="Enter Description Product" value="{{newDescription}}">
+  <br><br>
+  <label for="price">Price</label>
+  <input class="{{#if errorPrice}}invalid{{else}}valid{{/if}}" type="text" id="price" name="newPrice" placeholder="Enter Price Product" value="{{newPrice}}">
+  <br><br>
+  <input type="hidden" name="productId" value="{{productId}}">
+  <button type="submit">Edit</button>
+</form>

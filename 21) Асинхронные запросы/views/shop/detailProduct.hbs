@@ -1,0 +1,10 @@
+<h1>Детальное описание товара</h1>
+<div class="product">
+  <h2>Title: {{product.title}}</h2>
+  <h2>Description: {{product.description}}</h2>
+  <h2>Price: ${{product.price}}</h2>
+  <img src="/{{product.imageurl}}" alt="{{product.title}}">
+  <h1>TEST: ID: {{product.id}}</h1>
+
+  {{> _buttonAddToCart product}}
+</div>

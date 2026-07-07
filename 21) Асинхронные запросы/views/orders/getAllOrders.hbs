@@ -1,0 +1,23 @@
+{{#if lengthPositive}}
+  <ol>
+    {{#each orders}}
+      <li class="main1">
+        <ol>
+          {{#each this.orders}}
+            <li class='main2'>
+              <h3>TEST: ORDERiD: {{this.id}}</h3>
+              <h3>TEST: PRODUCTiD: {{this.product_id}}</h3>
+
+              <p>Title: {{this.title}}</p>
+              <p>Quantity: {{this.quantity}}</p>
+            </li>
+          {{/each}}
+        </ol>
+
+        <a href="/orders/{{this.orderId}}">Invoice</a>
+      </li>
+    {{/each}}
+  </ol>
+{{else}}
+  <h1>No Orders</h1>
+{{/if}}

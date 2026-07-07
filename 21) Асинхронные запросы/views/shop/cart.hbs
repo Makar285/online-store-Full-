@@ -1,0 +1,43 @@
+<h1>Cart: </h1>
+{{#if lengthPositive}}
+  {{#each products}}
+    <div class="product">
+      <h1>TEST: ID: {{this.id}}</h1>
+      <h3>Title: {{this.title}}</h3>
+      <img src="/{{this.imageurl}}" alt="{{this.title}}">
+      <h3>Description: {{this.description}}</h3>
+      <h3>Price: ${{this.price}}</h3>
+      <h3>Quantity: {{this.quantity}}</h3>
+
+      {{> _detailInformation}}
+
+      <form action="/shop/cart/one-delete-product" method="POST">
+        <input type="hidden" name="productId" value="{{this.id}}">
+
+        <button type="submit">Удалить из корзины 1 товар данного типа</button>
+      </form>
+
+      <form action="/shop/cart/all-delete-product" method="POST">
+        <input type="hidden" name="productId" value="{{this.id}}">
+      
+        <button type="submit">Удалить из корзины все товары данного типа</button>
+      </form>
+    </div>
+  {{/each}}
+  <h2>Total Price: {{totalPrice}}</h2>
+  <form action="/shop/cart/delete" method="GET">
+    <button type="submit">Удалить из корзины все товары</button>
+  </form>
+
+  <form action="/orders/add" method="POST">
+    {{#each products}}
+      <input type="hidden" name="product" value="{{this.id}}">
+      <input type="hidden" name="quantity" value="{{this.quantity}}">
+
+    {{/each}}
+
+    <button type="submit">Оформить заказ</button>
+  </form>
+{{else}}
+  <h1>No Products</h1>
+{{/if}}

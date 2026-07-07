@@ -1,0 +1,38 @@
+<div style="text-align: center;">
+  {{#if firstPage}}
+    <span class="active">{{page}}</span>
+
+    {{#if countPageNotEqual1}}
+      <a href="?page={{afterPage}}">{{afterPage}}</a>
+
+      {{#if afterPageNotEqualLastPageNumber}}
+        <a href="?page={{lastPageNumber}}">{{lastPageNumber}}</a>
+      {{/if}}
+    {{/if}}
+  {{/if}}
+
+  {{#if lastPage}}
+    {{#if beforePageNotEqualOne}}
+      <a href="?page=1">1</a>
+    {{/if}}
+
+    <a href="?page={{beforePage}}">{{beforePage}}</a>
+    <span class="active">{{page}}</span>
+  {{/if}}
+
+  {{#if otherPage}}
+    {{#if beforePageNotEqualOne}}
+      <a href="?page=1">1</a>
+    {{/if}}
+
+    <a href="?page={{beforePage}}">{{beforePage}}</a>
+    <span class="active">{{page}}</span>
+    {{#if countPageNotEqual1}}
+      <a href="?page={{afterPage}}">{{afterPage}}</a>
+    {{/if}}
+
+    {{#if afterPageNotEqualLastPageNumber}}
+      <a href="?page={{lastPageNumber}}">{{lastPageNumber}}</a>
+    {{/if}}
+  {{/if}}
+</div>

@@ -1,0 +1,7 @@
+[
+  { "id": 1, "title": "Main Book", "description": "GOOD", "price": 1000 },
+  { "id": 2, "title": "Phone", "description": "zxzxzxzx", "price": 1234.232 },
+  { "id": 3, "title": "Main Book2", "description": "GOOD2", "price": 10002 },
+  { "id": 4, "title": "Main Book3", "description": "GOOD3", "price": 10003 },
+  { "id": 5, "title": "Main Book4", "description": "GOOD4", "price": 10004 }
+]

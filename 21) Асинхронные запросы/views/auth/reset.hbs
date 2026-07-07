@@ -1,0 +1,8 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+<form action="/reset" method="POST">
+  <label for="email">Email: </label>
+  <input type="email" placeholder="Enter Your Email" id="email" name="email">
+  <br><br>
+  <button type="submit">Reset Password</button>
+</form>

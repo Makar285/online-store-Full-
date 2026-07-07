@@ -1,0 +1,7 @@
+{{#if @root.isLoggedIn}}
+  <form action="/shop/add-to-cart" method="POST">
+    <input type="hidden" name="productId" value="{{this.id}}">
+    
+    <button type="submit">Добавить в корзину</button>
+  </form>
+{{/if}}

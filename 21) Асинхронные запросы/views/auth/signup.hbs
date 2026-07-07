@@ -1,0 +1,23 @@
+{{> _listErrors hasError=hasError arrayErrors=arrayErrors}}
+
+<form action="/signup" method="POST">
+  <label for="firstName">First Name</label>
+  <input class="{{#if errorFirstName}}invalid{{else}}valid{{/if}}" type="text" id="firstName" name="firstName" placeholder="Enter Your First Name" value="{{firstName}}">
+  <br><br>
+  <label for="lastName">Last Name</label>
+  <input class="{{#if errorLastName}}invalid{{else}}valid{{/if}}" type="text" id="lastName" name="lastName" placeholder="Enter Your Last Name" value="{{lastName}}">
+  <br><br>
+  <label for="age">Age</label>
+  <input class="{{#if errorAge}}invalid{{else}}valid{{/if}}" type="number" id="age" name="age" placeholder="Enter Your Age" value="{{age}}">
+  <br><br>
+  <label for="email">Email</label>
+  <input class="{{#if errorEmail}}invalid{{else}}valid{{/if}}" type="email" id="email" name="email" placeholder="Enter email" value="{{email}}">
+  <br><br>
+  <label for="password">Password</label>
+  <input class="{{#if errorPassword}}invalid{{else}}valid{{/if}}" type="password" id="password" name="password" placeholder="Enter password" value="{{password}}">
+  <br><br>
+  <label for="confirmPassword">Confirm password</label>
+  <input class="{{#if errorConfirmPassword}}invalid{{else}}valid{{/if}}" type="password" id="confirmPassword" name="confirmPassword" placeholder="Enter confirm password" value="{{confirmPassword}}">
+  <br><br>
+  <button type="submit">Signup</button>
+</form>

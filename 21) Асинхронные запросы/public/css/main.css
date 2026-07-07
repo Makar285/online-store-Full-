@@ -1,0 +1,35 @@
+* {
+  background-color: aqua;
+}
+
+.active {
+  padding: 5px;
+  background-color: rgb(7, 0, 68);
+  color: rgb(247, 0, 255);
+}
+
+.noactive {
+  padding: 5px;
+  background-color: rgb(60, 59, 63);
+  color: rgb(147, 60, 150);
+}
+
+.product {
+  box-shadow: 5px 3px 15px;
+}
+
+form .invalid {
+  border-color: red;
+}
+
+form .valid {
+  border-color: lime;
+}
+
+.main1 {
+  margin-bottom: 75px;
+}
+
+.main2 {
+  margin-bottom: 20px;
+}
